@@ -26,10 +26,12 @@ class OnlineSalesRegisterCollector:
 
 
     def delete_item_from_check(self, name=None):
-        self.__name_items.remove(name)
-        self.__number_items -= 1
         if name not in self.__name_items:
             raise NameError('Позиция отсутствует в чеке')
+
+        self.__name_items.remove(name)
+        self.__number_items -= 1
+
 
     def check_amount(self):
         total = []
